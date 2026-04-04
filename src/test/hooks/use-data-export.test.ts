@@ -13,8 +13,8 @@ describe("data export/import", () => {
 
     const createObjectURL = vi.fn(() => "blob:url");
     const revokeObjectURL = vi.fn();
-    global.URL.createObjectURL = createObjectURL;
-    global.URL.revokeObjectURL = revokeObjectURL;
+    (globalThis as unknown as { URL: { createObjectURL: typeof createObjectURL; revokeObjectURL: typeof revokeObjectURL } }).URL.createObjectURL = createObjectURL;
+    (globalThis as unknown as { URL: { createObjectURL: typeof createObjectURL; revokeObjectURL: typeof revokeObjectURL } }).URL.revokeObjectURL = revokeObjectURL;
 
     const clickSpy = vi.fn();
     vi.spyOn(document, "createElement").mockReturnValueOnce({
