@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-body: "Inter", sans-serif;
+
+  --color-nothing-bg: var(--bg-primary);
+  --color-nothing-surface: var(--bg-surface);
+  --color-nothing-elevated: var(--bg-elevated);
+  --color-nothing-border-default: var(--border-default);
+  --color-nothing-border-muted: var(--border-muted);
+  --color-nothing-text-primary: var(--text-primary);
+  --color-nothing-text-secondary: var(--text-secondary);
+  --color-nothing-text-muted: var(--text-muted);
+  --color-nothing-text-dim: var(--text-dim);
+  --color-nothing-accent: #ff0000;
+}
+
+:root,
+[data-theme="dark"] {
+  --bg-primary: #000000;
+  --bg-surface: #0a0a0a;
+  --bg-elevated: #1a1a1a;
+  --border-default: #333333;
+  --border-muted: #1a1a1a;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --text-muted: #666666;
+  --text-dim: #444444;
+}
+
+[data-theme="light"] {
+  --bg-primary: #fafafa;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f5f5f5;
+  --border-default: #e0e0e0;
+  --border-muted: #eeeeee;
+  --text-primary: #000000;
+  --text-secondary: #333333;
+  --text-muted: #999999;
+  --text-dim: #cccccc;
+}
+
+* {
+  border-radius: 0 !important;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
