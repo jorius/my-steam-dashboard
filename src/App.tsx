@@ -7,6 +7,7 @@ import { AuthGate } from "./features/auth/AuthGate";
 import { LibraryPage } from "./features/library/LibraryPage";
 import { FamilyPage } from "./features/family/FamilyPage";
 import { FavoritesPage } from "./features/favorites/FavoritesPage";
+import { AchievementsPage } from "./features/achievements/AchievementsPage";
 import { useUserStore } from "./stores/user-store";
 
 const queryClient = new QueryClient({
@@ -19,9 +20,6 @@ const queryClient = new QueryClient({
 });
 
 // Placeholder pages — will be replaced in later tasks
-function AchievementsPage() {
-  return <div className="py-8 font-heading text-xl">Achievements</div>;
-}
 function SettingsPage() {
   return <div className="py-8 font-heading text-xl">Settings</div>;
 }
