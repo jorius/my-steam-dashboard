@@ -4,6 +4,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { NavBar } from "./components/NavBar";
 import { Container } from "./components/Container";
 import { AuthGate } from "./features/auth/AuthGate";
+import { LibraryPage } from "./features/library/LibraryPage";
 import { useUserStore } from "./stores/user-store";
 
 const queryClient = new QueryClient({
@@ -16,9 +17,6 @@ const queryClient = new QueryClient({
 });
 
 // Placeholder pages — will be replaced in later tasks
-function LibraryPage() {
-  return <div className="py-8 font-heading text-xl">Library</div>;
-}
 function FamilyPage() {
   return <div className="py-8 font-heading text-xl">Family</div>;
 }
