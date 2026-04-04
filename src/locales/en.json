@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "library": "Library",
+    "family": "Family",
+    "favorites": "Favorites",
+    "achievements": "Achievements",
+    "settings": "Settings"
+  },
+  "auth": {
+    "title": "Welcome to STEAM.DASH",
+    "apiKeyLabel": "Steam API Key",
+    "apiKeyPlaceholder": "Enter your Steam API key",
+    "steamIdLabel": "Steam ID",
+    "steamIdPlaceholder": "Enter your Steam ID (76561198...)",
+    "connect": "Connect",
+    "validating": "Validating...",
+    "invalidKey": "Invalid API key. Please check and try again.",
+    "getKeyHint": "Get your API key from Steam"
+  },
+  "library": {
+    "title": "Library",
+    "stats": {
+      "totalGames": "Total Games",
+      "totalPlaytime": "Total Playtime",
+      "perfectGames": "Perfect Games",
+      "avgCompletion": "Avg. Completion"
+    },
+    "filters": {
+      "search": "Search by name, genre, tag...",
+      "genre": "Genre",
+      "status": "Status",
+      "playtime": "Playtime",
+      "sort": "Sort",
+      "results": "{{count}} results"
+    },
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "notStarted": "Not Started",
+      "noAchievements": "No Achievements"
+    },
+    "sort": {
+      "name": "Name",
+      "playtime": "Playtime",
+      "completion": "Completion %",
+      "recent": "Recently Played",
+      "metacritic": "Metacritic"
+    },
+    "card": {
+      "owned": "OWNED",
+      "family": "FAMILY",
+      "hoursPlayed": "{{hours}}h",
+      "neverPlayed": "Never played"
+    }
+  },
+  "family": {
+    "title": "Family",
+    "all": "ALL",
+    "games": "{{count}} games",
+    "ownedBy": "Owned by:",
+    "played": "{{hours}}h played",
+    "notPlayed": "Not played"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "empty": "No favorite games yet. Star games from your library to add them here."
+  },
+  "achievements": {
+    "title": "Achievements",
+    "locked": "Locked",
+    "unlocked": "Unlocked",
+    "all": "All",
+    "status": {
+      "locked": "LOCKED",
+      "unlocked": "UNLOCKED"
+    },
+    "globalUnlock": "{{percent}}% of players unlocked",
+    "track": "TRACK",
+    "untrack": "UNTRACK",
+    "guide": {
+      "communityGuide": "COMMUNITY GUIDE",
+      "myNotes": "MY NOTES",
+      "noGuide": "No community guide available.",
+      "addNote": "Add a note...",
+      "saveNote": "Save"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "apiKey": "Steam API Key",
+    "steamId": "Steam ID",
+    "proxyUrl": "CORS Proxy URL",
+    "theme": "Theme",
+    "language": "Language",
+    "show": "Show",
+    "hide": "Hide",
+    "data": "Data Management",
+    "exportData": "Export Data",
+    "importData": "Import Data",
+    "clearAll": "Clear All",
+    "clearConfirm": "Are you sure? This will delete all your data.",
+    "importSuccess": "Data imported successfully.",
+    "importError": "Failed to import data. Invalid file."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong.",
+    "retry": "Retry",
+    "hours": "h",
+    "noData": "No data available."
+  }
+}

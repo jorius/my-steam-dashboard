@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "library": "Biblioteca",
+    "family": "Familia",
+    "favorites": "Favoritos",
+    "achievements": "Logros",
+    "settings": "Ajustes"
+  },
+  "auth": {
+    "title": "Bienvenido a STEAM.DASH",
+    "apiKeyLabel": "Clave API de Steam",
+    "apiKeyPlaceholder": "Ingresa tu clave API de Steam",
+    "steamIdLabel": "Steam ID",
+    "steamIdPlaceholder": "Ingresa tu Steam ID (76561198...)",
+    "connect": "Conectar",
+    "validating": "Validando...",
+    "invalidKey": "Clave API no válida. Por favor, revisa e intenta de nuevo.",
+    "getKeyHint": "Obtén tu clave API en Steam"
+  },
+  "library": {
+    "title": "Biblioteca",
+    "stats": {
+      "totalGames": "Juegos Totales",
+      "totalPlaytime": "Tiempo Total",
+      "perfectGames": "Juegos Perfectos",
+      "avgCompletion": "Completado Prom."
+    },
+    "filters": {
+      "search": "Buscar por nombre, género, etiqueta...",
+      "genre": "Género",
+      "status": "Estado",
+      "playtime": "Tiempo de juego",
+      "sort": "Ordenar",
+      "results": "{{count}} resultados"
+    },
+    "status": {
+      "completed": "Completado",
+      "inProgress": "En progreso",
+      "notStarted": "Sin empezar",
+      "noAchievements": "Sin logros"
+    },
+    "sort": {
+      "name": "Nombre",
+      "playtime": "Tiempo de juego",
+      "completion": "% Completado",
+      "recent": "Jugado recientemente",
+      "metacritic": "Metacritic"
+    },
+    "card": {
+      "owned": "PROPIO",
+      "family": "FAMILIA",
+      "hoursPlayed": "{{hours}}h",
+      "neverPlayed": "Nunca jugado"
+    }
+  },
+  "family": {
+    "title": "Familia",
+    "all": "TODOS",
+    "games": "{{count}} juegos",
+    "ownedBy": "Propiedad de:",
+    "played": "{{hours}}h jugadas",
+    "notPlayed": "Sin jugar"
+  },
+  "favorites": {
+    "title": "Favoritos",
+    "empty": "Aún no tienes juegos favoritos. Marca juegos con estrella desde tu biblioteca."
+  },
+  "achievements": {
+    "title": "Logros",
+    "locked": "Bloqueados",
+    "unlocked": "Desbloqueados",
+    "all": "Todos",
+    "status": {
+      "locked": "BLOQUEADO",
+      "unlocked": "DESBLOQUEADO"
+    },
+    "globalUnlock": "{{percent}}% de jugadores lo desbloquearon",
+    "track": "SEGUIR",
+    "untrack": "DEJAR DE SEGUIR",
+    "guide": {
+      "communityGuide": "GUÍA DE LA COMUNIDAD",
+      "myNotes": "MIS NOTAS",
+      "noGuide": "No hay guía de la comunidad disponible.",
+      "addNote": "Agregar una nota...",
+      "saveNote": "Guardar"
+    }
+  },
+  "settings": {
+    "title": "Ajustes",
+    "apiKey": "Clave API de Steam",
+    "steamId": "Steam ID",
+    "proxyUrl": "URL del Proxy CORS",
+    "theme": "Tema",
+    "language": "Idioma",
+    "show": "Mostrar",
+    "hide": "Ocultar",
+    "data": "Gestión de Datos",
+    "exportData": "Exportar Datos",
+    "importData": "Importar Datos",
+    "clearAll": "Borrar Todo",
+    "clearConfirm": "¿Estás seguro? Esto eliminará todos tus datos.",
+    "importSuccess": "Datos importados exitosamente.",
+    "importError": "Error al importar datos. Archivo no válido."
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Algo salió mal.",
+    "retry": "Reintentar",
+    "hours": "h",
+    "noData": "No hay datos disponibles."
+  }
+}
