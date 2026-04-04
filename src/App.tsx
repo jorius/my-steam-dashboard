@@ -8,6 +8,7 @@ import { LibraryPage } from "./features/library/LibraryPage";
 import { FamilyPage } from "./features/family/FamilyPage";
 import { FavoritesPage } from "./features/favorites/FavoritesPage";
 import { AchievementsPage } from "./features/achievements/AchievementsPage";
+import { SettingsPage } from "./features/settings/SettingsPage";
 import { useUserStore } from "./stores/user-store";
 
 const queryClient = new QueryClient({
@@ -18,11 +19,6 @@ const queryClient = new QueryClient({
     },
   },
 });
-
-// Placeholder pages — will be replaced in later tasks
-function SettingsPage() {
-  return <div className="py-8 font-heading text-xl">Settings</div>;
-}
 
 function ThemeSync() {
   const theme = useUserStore((s) => s.theme);
